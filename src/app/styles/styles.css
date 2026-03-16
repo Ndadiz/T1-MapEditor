@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, #root {
+    height: 100%;
+}
+
+@font-face {
+    font-family: 'ALSHauss-Medium';
+    src: url(../../shared/fonts/ALSHauss-Medium.woff2);
+}
+
+@font-face {
+    font-family: 'ALSHauss-Regular';
+    src: url(../../shared/fonts/ALSHauss-Regular.woff2);
+}
